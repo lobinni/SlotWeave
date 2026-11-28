@@ -1,0 +1,43 @@
+{
+  "release": "slotweave-1",
+  "status": "DEPLOYED",
+  "description": "Source-grounded slot scheduling with independently approved allowance schedules.",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js",
+  "contractSource": "contracts/slotweave.py",
+  "sourceDocument": "https://raw.githubusercontent.com/github/docs/main/content/graphql/overview/rate-limits-and-query-limits-for-the-graphql-api.md",
+  "sourceSha256": "9fd45c6f6bca2befec4ee76da4c616afdb31420e4c64eaa72aeb238fd5771b7d",
+  "address": "0x57E4CE3093fEF773062250D7FF21ed2037f6a28C",
+  "deployTransaction": "",
+  "deployedAt": "",
+  "deployedBy": "",
+  "contracts": {
+    "slotWeave": {
+      "label": "SlotWeave core",
+      "address": "0x57E4CE3093fEF773062250D7FF21ed2037f6a28C",
+      "deployTransaction": "",
+      "sourceSha256": "9fd45c6f6bca2befec4ee76da4c616afdb31420e4c64eaa72aeb238fd5771b7d",
+      "deployedAt": "",
+      "deployedBy": "",
+      "explorer": "https://explorer-studio.genlayer.com/address/0x57E4CE3093fEF773062250D7FF21ed2037f6a28C",
+      "reportedVersion": "slotweave-1"
+    }
+  },
+  "addresses": {
+    "slotWeave": "0x57E4CE3093fEF773062250D7FF21ed2037f6a28C"
+  },
+  "fills": {
+    "committedPlan": "",
+    "blockedPlan": "",
+    "reviewPlan": "",
+    "cancelledPlan": ""
+  },
+  "notes": [
+    "contracts.slotWeave.address is the live target used by the interface, the SDK and every script.",
+    "The contract reports slotweave-1 from protocol(), which is the release recorded here.",
+    "sourceSha256 is sha256(contracts/slotweave.py); scripts/verify.ts refuses to pass if they disagree.",
+    "Set SLOTWEAVE_ADDRESS in the shell to override the address without editing this file."
+  ],
+  "explorerUrl": "https://explorer-studio.genlayer.com/address/0x57E4CE3093fEF773062250D7FF21ed2037f6a28C"
+}
